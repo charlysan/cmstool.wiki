@@ -1,10 +1,10 @@
-# DOCSIS cable modem and 4G interference
+# Introduction
 
 The purpose of this document is to show how to diagnose possible interference to DOCSIS cable modems by collecting SNR samples from modem's web UI interface status page, and analyze them using tools like `python` and `matplotlib`. 
 
-## Introduction
+# Motivation
 
-The real purpose of [cmstool](https://github.com/charlysan/cmstool) was to try to find out why the downstream signal of my cable modem was suffering from heavy degradation. The problem persisted for many weeks, and my internet provider was not able to find a solution to the problem. 
+The motivation for building [cmstool](https://github.com/charlysan/cmstool) was to try to find out why the downstream signal of my cable modem was suffering from heavy degradation. The problem persisted for many weeks, and my internet provider was not able to find a solution to the problem. 
 
 ### Hardware
 
